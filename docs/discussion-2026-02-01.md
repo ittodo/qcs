@@ -38,6 +38,7 @@
 - Added `.h` heuristic detection to choose C vs C++ based on content (C++ keywords => C++ parser).
 - Improved search ranking (weighted BM25), added snippets, and allowed multi-type filters in search.
 - Tuned search defaults: stronger symbol-name weighting and longer snippet window.
+- Added `qcs mcp` command, setup script, and README instructions for MCP client config.
 
 ## MCP Server (2026-02-01)
 - Added stdio MCP server at `src/mcp/server.ts`.

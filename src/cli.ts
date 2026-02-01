@@ -1,6 +1,7 @@
 import { addCommand } from "./commands/add";
 import { embedCommand } from "./commands/embed";
 import { getCommand } from "./commands/get";
+import { mcpCommand } from "./commands/mcp";
 import { searchCommand } from "./commands/search";
 import { statusCommand } from "./commands/status";
 import { usageText } from "./usage";
@@ -29,6 +30,9 @@ switch (command) {
     break;
   case "status":
     await statusCommand(rest);
+    break;
+  case "mcp":
+    await mcpCommand();
     break;
   case "help":
     console.log(usageText());

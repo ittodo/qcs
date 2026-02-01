@@ -7,6 +7,7 @@ export function usageText(): string {
     "  qcs embed [--provider <name>] [--model <name>] [--dry-run]",
     "  qcs search <query> [--type <symbolType[,symbolType...]>] [--types <symbolType,...>] [--json] [--limit <n>] [--order score|path|symbol] [--methods] [--snippet] [--snippet-tokens <n>]",
     "  qcs get <symbol> [--type <symbolType>] [--file <path>] [--json] [--limit <n>] [--no-content] [--no-comments]",
+    "  qcs mcp",
     "  qcs status",
     "",
     "Examples:",
